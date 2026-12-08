@@ -2,7 +2,7 @@
 
 **Summary:** I designed and deployed a secure Microsoft Azure environment for a fictional three-team company: identity and access, role-restricted storage, six VMs, isolated networks, and a tiered backup and monitoring plan. Screenshots below show the working environment.
 
-*Class project for IT330, Ensign College (February 2025).*
+
 
 ## At a Glance
 
